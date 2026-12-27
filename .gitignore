@@ -1,0 +1,6 @@
+/concept/
+/vendor/
+/.phpunit.cache/
+/.php-cs-fixer.cache
+/.claude/settings.local.json
+/examples/output/

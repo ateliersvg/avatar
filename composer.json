@@ -1,0 +1,66 @@
+{
+    "name": "atelier/avatar",
+    "description": "Generate deterministic SVG avatars in PHP from names, email addresses or account IDs",
+    "license": "MIT",
+    "type": "library",
+    "homepage": "https://ateliersvg.com/avatar/",
+    "keywords": [
+        "avatar",
+        "svg",
+        "identicon",
+        "initials",
+        "deterministic",
+        "generative",
+        "php-svg",
+        "atelier-svg"
+    ],
+    "support": {
+        "issues": "https://github.com/ateliersvg/avatar/issues",
+        "source": "https://github.com/ateliersvg/avatar"
+    },
+    "authors": [
+        {
+            "name": "Simon André",
+            "email": "smn.andre@gmail.com",
+            "homepage": "https://smnandre.dev"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.94",
+        "phpstan/phpstan": "^2.4.1",
+        "phpunit/phpunit": "^12.5.51 || ^13.5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Atelier\\Avatar\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Atelier\\Avatar\\Tests\\": "tests/"
+        },
+        "files": [
+            "tests/mb_chr_portable.php"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "coverage": "@php -d pcov.enabled=1 vendor/bin/phpunit --coverage-text --coverage-clover=.phpunit.cache/coverage.xml",
+        "cs": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+        "cs:fix": "vendor/bin/php-cs-fixer fix",
+        "gallery": "php examples/gallery.php",
+        "qa": [
+            "@cs",
+            "@sa",
+            "@test"
+        ],
+        "sa": "vendor/bin/phpstan analyse --memory-limit=-1",
+        "test": "vendor/bin/phpunit"
+    }
+}
