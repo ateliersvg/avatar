@@ -114,15 +114,18 @@ echo '<img src="'.$avatar->dataUri().'" alt="Ada Lovelace">';
 
 ## Contributing
 
+[Report a bug or suggest a feature](https://github.com/ateliersvg/avatar/issues/new)
+or [open a pull request](https://github.com/ateliersvg/avatar/pulls).
+
 Run the checks before submitting a change.
 
 ```bash
 composer qa
-composer coverage
 ```
 
-Keep line coverage at 100% with PCOV or Xdebug. The [reference SVGs](tests/golden/)
-capture the rendering contract.
+Please add tests for your changes and update the documentation where needed.
+
+The [reference SVGs](tests/golden/) capture the rendering contract.
 
 ## License
 
